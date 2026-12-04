@@ -22,7 +22,7 @@ Two premise failures were therefore banked at seeding (Section 4). Everything th
 
 ---
 
-## 1. Literature study (the deep leg)
+## 1. The deep leg
 
 Five standing sources were worked for each fertile area — arXiv, Semantic Scholar, DBLP-verifiable venue records, Papers with Code / GitHub implementations, and proceedings (CRYPTO, EUROCRYPT, ASIACRYPT, CHES/TCHES, FSE/ToSC, DATE, Inscrypt). Citation trails were followed forward from the three anchor lines (Gohr's neural distinguishers; the ASCAD deep-learning SCA line; automated/ML trail search) via Semantic Scholar citation records and backward through their reference lists. All dates below are original-publication dates (arXiv v1 where applicable).
 

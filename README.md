@@ -31,11 +31,10 @@ Scoped against the evidence the run itself produced, that goal means one thing: 
 
 The loop is the product as much as any candidate:
 
-1. **The research agent explores** — literature study and cross-domain seeding against primary sources (arXiv, IACR ePrint, proceedings, DBLP), every paper dated from its original publication.
-2. **Synthesis** — surviving seeds are fused into candidates with named mechanisms and pre-registered kill conditions.
-3. **The scoring gate scores** — novelty .30 / coherence .20 / feasibility .20 / redundancy-safety .15 / evidence .15; a pass requires weighted ≥ 0.65 **and** novelty ≥ 0.60 **and** redundancy-safety ≥ 0.60.
-4. **GPT red-teams** — an external model, advisory only, whose named changes are dispositioned one by one. Its claims enter as *leads to verify*, never as findings; this run caught it in two bibliographic errors and corrected them against primary sources.
-5. **The feedback step** — each cycle's output becomes the next cycle's input through an auditable conversion, not an automatic handoff.
+1. **Synthesis** — surviving seeds are fused into candidates with named mechanisms and pre-registered kill conditions.
+2. **The scoring gate scores** — novelty .30 / coherence .20 / feasibility .20 / redundancy-safety .15 / evidence .15; a pass requires weighted ≥ 0.65 **and** novelty ≥ 0.60 **and** redundancy-safety ≥ 0.60.
+3. **GPT red-teams** — an external model, advisory only, whose named changes are dispositioned one by one. Its claims enter as *leads to verify*, never as findings; this run caught it in two bibliographic errors and corrected them against primary sources.
+4. **The feedback step** — each cycle's output becomes the next cycle's input through an auditable conversion, not an automatic handoff.
 
 Discipline that does not bend: **kill conditions are fixed in advance and never relaxed**; a falsified premise is *banked as a product*, not quietly dropped; every novelty claim carries a label from the five-class taxonomy the red team imposed — **exact collision / functional overlap / domain transfer / novel composition / demonstrated performance**.
 
