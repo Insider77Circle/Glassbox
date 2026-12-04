@@ -2,8 +2,8 @@
 
 **Run ID:** 2026-12-04-ai-aes-cryptanalysis
 **Date:** 2026-12-04
-**Cluster:** Agent X (exploration) × Meta-Architect (synthesis) × JEV Novelty Gate
-**Commission:** Academic research fusion for a proof-of-concept paper on an AI de-encryption skill/application targeting AES with 128-, 192-, and 256-bit keys. Test run of the cluster, with Darell's additional direction: *go deep into research study and fusion.*
+**Method:** the research agent (exploration) × the synthesis agent (synthesis) × the scoring gate
+**Commission:** Academic research fusion for a proof-of-concept paper on an AI de-encryption skill/application targeting AES with 128-, 192-, and 256-bit keys. Test run of the research team, with Darell's additional direction: *go deep into research study and fusion.*
 **Mode:** Read-only against the world. Nothing published, installed, or built.
 
 ---
@@ -92,7 +92,7 @@ Five standing sources were worked for each fertile area — arXiv, Semantic Scho
 
 ---
 
-## 2. Agent X seeding (the deep fusion leg)
+## 2. Research-agent seeding (the deep fusion leg)
 
 **18 seeds generated.** Constituent domains: SCA-DL (side-channel ML), ND (neural distinguishers), AGT (LLM agent orchestration), SOLV (MILP/SAT/CP solver tooling), FI-ML (fault-injection ML), KSA (key-schedule / related-key analysis), GEN (generative augmentation), PSYN (program synthesis — distant), ANOM/SSL (anomaly detection & self-supervised learning — distant), RL (reinforcement-learning search control), FED (federated learning — distant).
 
@@ -133,7 +133,7 @@ All three fuzzing branches (Alpha: API/dependency embedding; Beta: workflow re-d
 
 ## 3. Synthesis and gate outcomes
 
-Full five-deliverable syntheses and per-dimension score bases: **CANDIDATES.md** (generated from the engine records; canonical records in `~/workspace/research-innovation-engine/candidates/`).
+Full five-deliverable syntheses and per-dimension score bases: **CANDIDATES.md** (generated from the engine records; canonical records held in the local run archive).
 
 | Candidate | Novelty (.30) | Coherence (.20) | Feasibility (.20) | Redundancy-safety (.15) | Evidence (.15) | Weighted | Verdict |
 |---|---|---|---|---|---|---|---|

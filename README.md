@@ -9,7 +9,7 @@
 > **Demonstrated performance: NONE** — for every candidate and artifact named below.
 > GLASSBOX is **reduced-round research cryptanalysis only**. **No claim about full-round AES appears anywhere in this repository**, and none should be read into it.
 
-On 2026-12-04, a governed research cluster — **Agent X** (exploration) × **Meta-Architect** (synthesis) × the **JEV novelty gate**, with **ChatGPT seated as an external adversarial red team** — ran a one-day investigation into a single question:
+On 2026-12-04, an autonomous research agent — working a governed loop of exploration, synthesis, and scoring against a fixed gate, with **ChatGPT seated as an external adversarial red team** — ran a one-day investigation into a single question:
 
 **Can AI systems genuinely advance AES cryptanalysis — and what survives when every claim is checked against the published record?**
 
@@ -29,11 +29,11 @@ Scoped against the evidence the run itself produced, that goal means one thing: 
 
 The loop is the product as much as any candidate:
 
-1. **Agent X explores** — literature study and cross-domain seeding against primary sources (arXiv, IACR ePrint, proceedings, DBLP), every paper dated from its original publication.
-2. **Meta-Architect synthesizes** — surviving seeds are fused into candidates with named mechanisms and pre-registered kill conditions.
-3. **The JEV gate scores** — novelty .30 / coherence .20 / feasibility .20 / redundancy-safety .15 / evidence .15; a pass requires weighted ≥ 0.65 **and** novelty ≥ 0.60 **and** redundancy-safety ≥ 0.60.
+1. **The research agent explores** — literature study and cross-domain seeding against primary sources (arXiv, IACR ePrint, proceedings, DBLP), every paper dated from its original publication.
+2. **Synthesis** — surviving seeds are fused into candidates with named mechanisms and pre-registered kill conditions.
+3. **The scoring gate scores** — novelty .30 / coherence .20 / feasibility .20 / redundancy-safety .15 / evidence .15; a pass requires weighted ≥ 0.65 **and** novelty ≥ 0.60 **and** redundancy-safety ≥ 0.60.
 4. **GPT red-teams** — an external model, advisory only, whose named changes are dispositioned one by one. Its claims enter as *leads to verify*, never as findings; this run caught it in two bibliographic errors and corrected them against primary sources.
-5. **Transduction** — each cycle's output becomes the next cycle's input through an auditable conversion, not an automatic handoff.
+5. **The feedback step** — each cycle's output becomes the next cycle's input through an auditable conversion, not an automatic handoff.
 
 Discipline that does not bend: **kill conditions are fixed in advance and never relaxed**; a falsified premise is *banked as a product*, not quietly dropped; every novelty claim carries a label from the five-class taxonomy the red team imposed — **exact collision / functional overlap / domain transfer / novel composition / demonstrated performance**.
 
@@ -129,7 +129,7 @@ GLASSBOX blueprint v1 declared the Yuan et al. extraction code **"NOT FOUND"** a
 | `assets/` | The run's own generated artwork (hero diagram, launch poster) |
 | `glassbox/` | Blueprint v1, v2, v3 · both GPT dispositions · Phase II GLASSBOX report |
 | `scoreboard/` | BUILD-SPEC v1 · GPT spec disposition *(v2 in flight at publication)* |
-| `record/` | RUN-REPORT · CANDIDATES · KEYSMITH-REPORT · CROSS-CANDIDATE-ASSESSMENT · DISPOSITION-GPT-REDTEAM · VERIFY-GPT-LEADS · both domain sweeps · REGATE · FINAL-OUTPUT · BUILD-ORDER-BO-2026-12-04-AES · AGENTX-BUILD-RESEARCH |
+| `record/` | RUN-REPORT · CANDIDATES · KEYSMITH-REPORT · CROSS-CANDIDATE-ASSESSMENT · DISPOSITION-GPT-REDTEAM · VERIFY-GPT-LEADS · both domain sweeps · REGATE · FINAL-OUTPUT · BUILD-ORDER-BO-2026-12-04-AES · BUILD-RESEARCH |
 
 **Documents only.** Every file here is text authored by this run. There is no third-party code, data, or model weight in this repository — the provenance fencing specified in the blueprints applies to this repo too. No licence file is included; default copyright applies.
 
@@ -139,4 +139,4 @@ Nothing here builds itself. The standing queue, in order: GPT's focused re-revie
 
 ![Launch poster](assets/launch-poster.webp)
 
-*Run: 2026-12-04 · Cluster: Agent X × Meta-Architect × JEV gate · Red team: ChatGPT (advisory) · Commissioner: Darell (Insider77Circle / Redstorm Research)*
+*Run: 2026-12-04 · Method: research agent × synthesis agent × scoring gate · Red team: ChatGPT (advisory) · Commissioner: Darell (Insider77Circle / Redstorm Research)*

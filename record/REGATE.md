@@ -1,6 +1,6 @@
 # CYCLE 2 RE-GATE — from scratch, five-class novelty standard
 
-**Date:** 2026-12-04 · **Gate:** JEV weights novelty .30 / coherence .20 / feasibility .20 / redundancy-safety .15 / evidence .15; pass = weighted ≥ 0.65 AND novelty ≥ 0.60 AND redundancy-safety ≥ 0.60. **No scores carried forward** (GPT Change 6). Every novelty claim below is labelled: exact collision / functional overlap / domain transfer / novel composition / demonstrated performance.
+**Date:** 2026-12-04 · **Gate:** the scoring gate — weights novelty .30 / coherence .20 / feasibility .20 / redundancy-safety .15 / evidence .15; pass = weighted ≥ 0.65 AND novelty ≥ 0.60 AND redundancy-safety ≥ 0.60. **No scores carried forward** (GPT Change 6). Every novelty claim below is labelled: exact collision / functional overlap / domain transfer / novel composition / demonstrated performance.
 
 **Cycle 2 evidence base:** VERIFY-GPT-LEADS.md (5/6 GPT leads verified in substance; 2 GPT bibliographic errors corrected), SWEEP-KEYSMITH-DOMAINS.md, SWEEP-GLASSBOX-DOMAINS.md.
 

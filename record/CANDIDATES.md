@@ -30,7 +30,7 @@ EASY: all data is public (ASCAD fixed/variable; DPAv4 AES-256); AISY and SCAAML 
 Stage 0 (days): reproduce baselines without the agent — AISY CNN on ASCAD fixed-key byte 2 and full 16 bytes (target: rank 0 within published trace counts), SCAAML tutorial attack, one DPAv4 byte. Pin framework versions; these numbers are the paper's control group. Stage 1: tool layer — wrap dataset loading, SNR/leakage detection (Welch t-test), POI window selection, model zoo (MLPbest, ASCAD CNN, ResNet, GPAM-style transformer), training, and rank evaluation as typed agent tools with structured outputs (GE curves as arrays, not prose). Stage 2: agent loop with ledger + budget — agent runs ASCAD fixed-key end-to-end; success criterion: rank 0 on all bytes within 2x the Stage-0 expert trace budget, decisions logged. Stage 3: hard targets — ASCAD variable-key, DPAv4 (AES-256) first-round and last-round bytes; failure-mode injection tests (synthetic desync, trace truncation) to verify the agent diagnoses rather than flails. Stage 4: ablations — agent vs. fixed pipeline vs. agent-without-BO-policy vs. agent-without-ledger, same budgets; AES-192 addressed by a ChipWhisperer capture campaign if hardware is available, else a clearly-labelled simulated-leakage transfer study. CONSTRAINT LIST: NO hand-tuned per-dataset agent prompts (one policy across datasets, or the key-size-invariance claim is void); NO cherry-picking seeds (pre-registered run counts, failures reported); NO claims about the AES algorithm (every result is about an implementation + dataset); NO unpublished Anthropic-harness comparisons presented as measurements (it is motivation, not a baseline); budgets denominated in traces, GPU-hours, and USD so the 2026 harness's ~$100k-per-result figure is a comparable reference point.
 
 
-### JEV gate scores
+### Scoring gate scores
 
 Weighted mean: **0.736** — verdict: **PASS**
 
@@ -68,7 +68,7 @@ EASY: both halves are reproducible from public artifacts — ASCAD/DPAv4 for tra
 Stage 0: reproduce single-channel baselines — ASCAD CNN key rank (traces only) and a DLFA-style fault classifier on simulated faults (faults only), same target bytes, published metrics. Stage 1: fusion layer on synthetic pairing — pair ASCAD traces with software-simulated faults on matching plaintexts/keys; implement calibrated log-posterior fusion; acceptance test: fused GE <= best single channel on >= 12 of 16 bytes at matched cost. Stage 2: physical pairing — collect a small paired dataset (one board, AES-128, fixed key, both modalities, pre-registered trace/fault counts); repeat the acceptance test on real faults. Stage 3: AES-256 extension via DPAv4 traces + simulated faults, labelled simulation; full physical AES-256 pairing only if Stage 2 succeeds. Stage 4: complementarity analysis — per-byte error correlation between channels, published either way (it is the paper's scientific core). CONSTRAINT LIST: NO early feature concatenation (fusion at posterior level only — that is the mechanism under test); NO reporting fusion gains without the matched-cost single-channel controls; NO silent use of simulated faults in any result labelled physical; NO claim beyond the tested implementations/key sizes.
 
 
-### JEV gate scores
+### Scoring gate scores
 
 Weighted mean: **0.628** — verdict: **HELD**
 
@@ -106,7 +106,7 @@ EASY: data generation for reduced-round AES is cheap and unlimited (chosen plain
 Stage 0: replicate the known answer — build the DSL and synthesizer, target 7-8 round Speck32/64, success criterion: recover a program within 0.005 accuracy of Gohr's published distinguisher accuracy at the same round, with the program's primitives visibly DDT-like. (If Stage 0 fails, the approach is falsified cheaply, before AES.) Stage 1: AES data pipeline — reduced-round AES-128 (4, 5, 6 rounds), fixed input differences from the mixture-differential literature, AutoND-style neural baseline trained in parallel as oracle. Stage 2: synthesis on AES-128 4 rounds, then 5; compare advantage vs. classical mixture-differential distinguisher and vs. the neural baseline at identical data budgets. Stage 3: disagreement-driven DSL extension (max two extension rounds — bounded recursion discipline), then AES-192/256 at the best round count (key size changes only the key schedule, so data-path distinguishers transfer; this is stated, not assumed, and tested). Stage 4: key-recovery extension attempt on the best distinguisher (Gohr-style neutral-bit/Bayesian key search) — stretch goal, reported separately. CONSTRAINT LIST: NO neural components in the final artifact (the deliverable is a program; networks are development oracles only); NO DSL primitives added after seeing AES test results except via the logged disagreement procedure; NO advantage claims without pre-registered sample sizes and confidence intervals; rounds and key sizes reported exactly — 'reduced-round AES' never abbreviated to 'AES' in any claim.
 
 
-### JEV gate scores
+### Scoring gate scores
 
 Weighted mean: **0.6995** — verdict: **PASS**
 
@@ -144,7 +144,7 @@ EASY: training data is synthetic and unlimited (related-key pairs are generated,
 Stage 0: baselines — reproduce a ciphertext-only RK-ND (AutoND adapted to related-key sampling) on AES-256 at 5, 6, 7 rounds; record accuracy/advantage per round. This is the control the whole paper stands on. Stage 1: trajectory featurization v1 (per-round active-byte masks + Hamming weights of round-key differences) + joint model; matched-data comparison vs. Stage 0. Stage 2: solver-verified curriculum — use a CP model in the style of Dong et al. to generate verified-compatible key differences as a training subset; test whether curriculum + trajectory beats trajectory alone. Stage 3: AES-192 (different schedule rhythm — 52 round-key words, different rotation cadence) as the generalization test; a method that only works on 256's schedule has learned a schedule, not a principle. Stage 4 (stretch): distinguisher-to-key-recovery extension on the best round, Gohr-style key ranking over related-key guesses. CONSTRAINT LIST: NO single-key claims (every result is related-key model, stated in every table heading); NO round counts beyond what was measured (no extrapolation curves presented as results); matched data budgets between feature conditions in every comparison; the classical CP-search results are the baseline to beat, not a strawman — same rounds, same model.
 
 
-### JEV gate scores
+### Scoring gate scores
 
 Weighted mean: **0.6365** — verdict: **HELD**
 

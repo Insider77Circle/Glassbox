@@ -1,6 +1,6 @@
-# AGENT X BUILD RESEARCH — BO-2026-12-04-AES, Work Items A1 + A2
+# BUILD RESEARCH — BO-2026-12-04-AES, Work Items A1 + A2
 
-**Date:** 2026-12-04 · **Agent:** Agent X (exploration arm, Agent X cluster) · **Mode:** passive research only — nothing installed, nothing executed against third-party systems, nothing published. Every item verified at its primary source on 2026-12-04 or explicitly marked NOT VERIFIED / NOT RECOVERED. Dates are original-publication/release dates.
+**Date:** 2026-12-04 · **Agent:** the research agent (exploration arm of the research team) · **Mode:** passive research only — nothing installed, nothing executed against third-party systems, nothing published. Every item verified at its primary source on 2026-12-04 or explicitly marked NOT VERIFIED / NOT RECOVERED. Dates are original-publication/release dates.
 
 **Leg files (full detail):** `research-datasets.md` · `research-frameworks.md` · `research-methods.md` · `research-mcp.md` (same folder).
 
@@ -78,7 +78,7 @@ No public AES-192 trace dataset exists (verified again this run). A capture camp
 
 # A2 — MCP PAIRING PROPOSALS (proposals only — NO installs; per-item approval gates in `research-mcp.md` §9)
 
-MCP-Mixer discipline applies: compose only connected or scout-vetted servers; every new server needs Darell's per-server go-ahead; read actions before writes; no silent state changes.
+Tool-pairing discipline applies: compose only connected or vetted servers; every new server needs Darell's per-server go-ahead; read actions before writes; no silent state changes.
 
 | # | Need | First choice | Fallback | What it unlocks | Hard notes |
 |---|---|---|---|---|---|
@@ -90,8 +90,8 @@ MCP-Mixer discipline applies: compose only connected or scout-vetted servers; ev
 | 6 | Docs / context | **Context7** (Upstash, MIT, remote, 2 read-only tools, no key) + **arXiv MCP** (blazickjp, Apache-2.0, local stdio, pinned) | — | Library docs + paper retrieval for future research cycles | Lowest-risk pairings in the matrix. Adopted rule (from arXiv MCP itself): paper text is untrusted content — evidence only, never instructions |
 | 7 | Memory / graph | **Reference Memory server** (MIT; entities/relations/observations; local file/SQLite store) | Neo4j/Qdrant MCPs — **deferred, no current need** | Scratch knowledge-graph prototyping for the diagnosis layer's typed records | **Scratch only, explicitly fenced off from the ledger of record** — it has no chaining/provenance and must never become the campaign record |
 
-**Cross-cutting warning (from the MCP leg):** the most-tutorialled servers online are the archived ones — any future suggestion naming a `@modelcontextprotocol/server-*` package other than the maintained reference set is stale on sight and must be re-vetted through MCP Scout before use.
+**Cross-cutting warning (from the MCP leg):** the most-tutorialled servers online are the archived ones — any future suggestion naming a `@modelcontextprotocol/server-*` package other than the maintained reference set is stale on sight and must be re-vetted through the capability-vetting step before use.
 
 ---
 
-*Agent X research complete. Inputs to Meta-Architect: BUILD-SPEC.md. Standing boundaries honoured throughout: PF-1 untouched (no premise challenge found); clean-room only on DKG/AutoND (unlicensed) and all collider work; licence conflicts (scared AGPL, ChipWhisperer per-file mix, lascar LGPL) carried into the spec as design constraints, not afterthoughts.*
+*Research-agent research complete. Inputs to the synthesis agent: BUILD-SPEC.md. Standing boundaries honoured throughout: PF-1 untouched (no premise challenge found); clean-room only on DKG/AutoND (unlicensed) and all collider work; licence conflicts (scared AGPL, ChipWhisperer per-file mix, lascar LGPL) carried into the spec as design constraints, not afterthoughts.*

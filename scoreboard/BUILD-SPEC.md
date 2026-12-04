@@ -1,12 +1,12 @@
 # BUILD SPECIFICATION — SCOREBOARD (working name)
 
-**Meta-Architect synthesis of Agent X build research (AGENTX-BUILD-RESEARCH.md), under Build Order BO-2026-12-04-AES.** Date: 2026-12-04. Status: **SPECIFICATION ONLY** — research and specification under the order's authority limits. No installs, no code execution against third-party systems, nothing published. The build starts on Darell's word at this spec; GPT red team gets the spec before any build decision (standing loop discipline).
+**Produced by the synthesis agent from the research agent's build research (BUILD-RESEARCH.md), under Build Order BO-2026-12-04-AES.** Date: 2026-12-04. Status: **SPECIFICATION ONLY** — research and specification under the order's authority limits. No installs, no code execution against third-party systems, nothing published. The build starts on Darell's word at this spec; GPT red team gets the spec before any build decision (standing loop discipline).
 
 ## 1. The goal, and the boundary that defines it
 
 **Commissioner's goal:** *"Building a robust decryption application is our goal here."* As scoped by the order against this run's evidence: **a robust AES key-recovery application** — side-channel campaigns (power/EM leakage) against devices running AES-128 and AES-256, governed and measured to the SCOREBOARD standard. Robust means: works across implementations and hardening levels, at matched and minimised trace budgets, with independent key verification, a hash-chained campaign ledger, and decision quality graded by full-information replay.
 
-**Hard boundary (PF-1, banked, lineage-permanent):** nothing in this spec claims, implies, or designs toward ciphertext-only AES key recovery. Agent X's Cycle-2 premise check found **no new evidence** reopening it (biclique line 2^126.1/2^189.7/2^254.4 stands in all 2026 assessments; the two 2026 near-misses are reduced-round or non-standard-model). The application's decryption surface is physical-implementation key recovery, exclusively.
+**Hard boundary (PF-1, banked, lineage-permanent):** nothing in this spec claims, implies, or designs toward ciphertext-only AES key recovery. The research agent's Cycle-2 premise check found **no new evidence** reopening it (biclique line 2^126.1/2^189.7/2^254.4 stands in all 2026 assessments; the two 2026 near-misses are reduced-round or non-standard-model). The application's decryption surface is physical-implementation key recovery, exclusively.
 
 ## 2. Architecture
 
@@ -80,7 +80,7 @@ Local job runner for training/evaluation jobs (the governed-GPU-job component **
 
 ## 4. Module → ingredient map (acceptance test 1: zero phantom ingredients)
 
-| Module | Verified ingredients (source: AGENTX-BUILD-RESEARCH.md) |
+| Module | Verified ingredients (source: BUILD-RESEARCH.md) |
 |---|---|
 | Trace Store | ASCAD v1 fixed/var (public domain) · ASCADv2 · DPAv4/v4.2 (contest terms) · AES_HD/AES_RD (licences NOT VERIFIED — excluded from headline benchmarks until resolved) · CHES 2025 GE Wars (held-out) · eShard (EM) |
 | Tool Layer | AISY patterns (MIT) · lascar patterns/library (LGPL-3.0) · AOD-style verifier (from Rousselot et al. 2026, method as published) |
@@ -91,18 +91,18 @@ Local job runner for training/evaluation jobs (the governed-GPU-job component **
 | Grader | Shields et al. 2021 replay method · Dudík et al. DR estimator (methods as published) |
 | Ops | MLflow (local) · MCP pairings per §6 (proposals only) |
 
-## 5. Skill Router composition proposal (for the build's execution — proposal, not activation)
+## 5. Skill-routing composition proposal (for the build's execution — proposal, not activation)
 
-Per the Router's own authority limits: this is an inspectable composition plan; the Router never activates an explicit-invocation-only skill by itself, and every ingredient keeps its own guardrails. Activation is Darell's word at build start.
+Per the routing step's own authority limits: this is an inspectable composition plan; the routing step never activates an explicit-invocation-only skill by itself, and every ingredient keeps its own guardrails. Activation is Darell's word at build start.
 
-- **Mode B — Vertical Chain (the build pipeline):** `research-innovation-engine` (governs the run; JEV gates each increment) → `recursive-bounce-search` (passive recon: ingredient/doc-vs-code gap checks per increment — *explicit-invocation skill, proposed not activated*) → `mcp-scout` (per-server vetting before any MCP pairing is adopted — *explicit-invocation*) → `mcp-mixer` (pairing composition per §6 — *explicit-invocation*) → build increments (§7) with **Gate 5 output-critic checks at every handoff** (schema-validated increment reports; a failed acceptance test holds the chain).
-- **Mode A — Horizontal Mix (per-increment working context, ≤4,000-token ceiling):** `local-cyber-research` (prior-art watch during the build — the KC7 collision half-life is months) × the increment's engineering focus. Gate 2 check: no polarity conflicts (both are propose/research-posture; the build's write actions stay with the chain, not the mix).
+- **Mode B — Vertical Chain (the build pipeline):** the research-governance procedure (governs the run; the scoring gate scores each increment) → a doc-vs-code gap-check procedure (passive recon: ingredient/doc-vs-code gap checks per increment — *explicit-invocation procedure, proposed not activated*) → a capability-vetting procedure (per-server vetting before any MCP pairing is adopted — *explicit-invocation*) → a tool-pairing procedure (pairing composition per §6 — *explicit-invocation*) → build increments (§7) with **Gate 5 output-critic checks at every handoff** (schema-validated increment reports; a failed acceptance test holds the chain).
+- **Mode A — Horizontal Mix (per-increment working context, ≤4,000-token ceiling):** a standing cyber-research collection procedure (prior-art watch during the build — the KC7 collision half-life is months) × the increment's engineering focus. Gate 2 check: no polarity conflicts (both are propose/research-posture; the build's write actions stay with the chain, not the mix).
 - **Mode C — Recursive Nesting:** per-increment red-team nests (an isolated child re-runs the increment's acceptance tests adversarially) — depth-capped per Gate 3; children inherit authority limits verbatim.
-- **Telemetry:** every routed run appends to the Router's `registry/telemetry.jsonl` per its Part 5; failed pairings down-ranked with the record cited.
+- **Telemetry:** every routed run appends to the routing step's telemetry log; failed pairings down-ranked with the record cited.
 
 ## 6. MCP pairing summary (from A2 — proposals only; full matrix + per-item gates in research-mcp.md §9)
 
-Adopt-if-approved, in order: **GitHub MCP (readonly endpoint first)** → **Reference Filesystem (allow-listed)** → **MLflow MCP (`ml` toolset only, local)** → **Google MCP Toolbox SQLite (SELECT-only role)** → **Context7 + arXiv MCP (read-only research pair)** → **Jupyter MCP (containerised Jupyter only)**. Deferred: W&B MCP (cloud-egress gate), Reference Memory (scratch only, fenced from the ledger), Neo4j/Qdrant (no current need). Rejected outright: archived reference Postgres/SQLite servers (unmaintained, known flaws). Each adoption is a separate per-item approval by Darell via MCP Scout discipline — **this spec installs nothing**.
+Adopt-if-approved, in order: **GitHub MCP (readonly endpoint first)** → **Reference Filesystem (allow-listed)** → **MLflow MCP (`ml` toolset only, local)** → **Google MCP Toolbox SQLite (SELECT-only role)** → **Context7 + arXiv MCP (read-only research pair)** → **Jupyter MCP (containerised Jupyter only)**. Deferred: W&B MCP (cloud-egress gate), Reference Memory (scratch only, fenced from the ledger), Neo4j/Qdrant (no current need). Rejected outright: archived reference Postgres/SQLite servers (unmaintained, known flaws). Each adoption is a separate per-item approval by Darell via capability-vetting discipline — **this spec installs nothing**.
 
 ## 7. Build increments (measurement spine first; each produces evidence)
 
@@ -186,6 +186,6 @@ Ambition is required; unpriced ambition is not. Each push names its evidence, it
 
 ## 11. Authority limits & next step
 
-Research and specification only under BO-2026-12-04-AES. **Nothing has been installed, executed, or published.** Next steps in loop order: (1) this spec + AGENTX-BUILD-RESEARCH.md to Darell; (2) **GPT red team on the spec** before any build decision (standing discipline); (3) the build itself starts only on Darell's word at the spec, with MCP adoptions and any hardware purchase as separate per-item approvals.
+Research and specification only under BO-2026-12-04-AES. **Nothing has been installed, executed, or published.** Next steps in loop order: (1) this spec + BUILD-RESEARCH.md to Darell; (2) **GPT red team on the spec** before any build decision (standing discipline); (3) the build itself starts only on Darell's word at the spec, with MCP adoptions and any hardware purchase as separate per-item approvals.
 
-*Meta-Architect synthesis complete. Cross-checks against the order's acceptance tests: (1) zero phantom ingredients — §4, every item verified at source in A1, NOT VERIFIED items excluded or fenced; (2) R1–R5 — §8 map; (3) kill conditions unchanged — §10; (4) five-class labels on every capability claim — §9; (5) PF-1 boundary — §1, §9, and the premise check in AGENTX-BUILD-RESEARCH.md.*
+*Synthesis complete. Cross-checks against the order's acceptance tests: (1) zero phantom ingredients — §4, every item verified at source in A1, NOT VERIFIED items excluded or fenced; (2) R1–R5 — §8 map; (3) kill conditions unchanged — §10; (4) five-class labels on every capability claim — §9; (5) PF-1 boundary — §1, §9, and the premise check in BUILD-RESEARCH.md.*

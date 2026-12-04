@@ -1,4 +1,4 @@
-# DISPOSITION RECORD — GPT RED TEAM OF PHASE II (transduction step)
+# DISPOSITION RECORD — GPT RED TEAM OF PHASE II (feedback step)
 
 **Date:** 2026-12-04 · **Seat:** ChatGPT, free-tier model, account "Mr Mac" (advisory only; every GPT claim below is UNVERIFIED until checked against primary sources). Conversation: chatgpt.com/c/6b130012-ab68-83ea-8dc3-b3f178780b72. **Inputs:** GLASSBOX-REPORT.md, KEYSMITH-REPORT.md (attachments), CROSS-CANDIDATE-ASSESSMENT.md (pasted in full — Free-plan attachment limit).
 

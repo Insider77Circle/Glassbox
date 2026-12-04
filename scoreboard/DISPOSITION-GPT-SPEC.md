@@ -1,4 +1,4 @@
-# DISPOSITION RECORD — GPT RED TEAM OF BUILD-SPEC.md (transduction step)
+# DISPOSITION RECORD — GPT RED TEAM OF BUILD-SPEC.md (feedback step)
 
 **Date:** 2026-12-04 · **Seat:** ChatGPT, free-tier, account "Mr Mac" (advisory only; GPT claims unverified until checked). Conversation: chatgpt.com/c/6b130012-ab68-83ea-8dc3-b3f178780b72. Spec delivered by paste (3 chunks — Free-plan attachment limit). **Process note:** after chunk 3, ChatGPT spontaneously produced an "INTEGRATED RED-TEAM ASSESSMENT — CONDITIONAL PASS" *before* the red-team prompt was sent; the prompted adversarial answer then returned the stricter verdict below. The prompted answer governs; the gap between the two is itself recorded (unprompted generosity vs adversarial-prompt rigour — trust the adversarial one).
 
@@ -33,4 +33,4 @@
 
 ## Loop state
 
-Build order → Agent X research → Meta-Architect spec → GPT red team: **PILOT WITHHELD** → this disposition. The authorised next step is a **spec-repair cycle** (the seven P0 contracts + P1 items, producing BUILD-SPEC v2), then GPT re-review, then the build decision at Darell's desk. Nothing has been built, installed, or purchased. The repair is adjustment-class work under the loop's bounded recursion: the spec's premise (the measurement is buildable and worth building) was NOT falsified — GPT: "I would not kill SCOREBOARD."
+Build order → research-agent research → synthesis-agent spec → GPT red team: **PILOT WITHHELD** → this disposition. The authorised next step is a **spec-repair cycle** (the seven P0 contracts + P1 items, producing BUILD-SPEC v2), then GPT re-review, then the build decision at Darell's desk. Nothing has been built, installed, or purchased. The repair is adjustment-class work under the loop's bounded recursion: the spec's premise (the measurement is buildable and worth building) was NOT falsified — GPT: "I would not kill SCOREBOARD."

@@ -197,7 +197,7 @@ Skills: DL-SCA practice (profiling methodology, GE statistics, the bias literatu
 
 ---
 
-## 9. Revised scoring (JEV Novelty Gate; weights: novelty .30, coherence .20, feasibility .20, redundancy-safety .15, evidence .15)
+## 9. Revised scoring (the scoring gate; weights: novelty .30, coherence .20, feasibility .20, redundancy-safety .15, evidence .15)
 
 | Dimension | Phase I | **Revised** | Basis for the revised score |
 |---|---|---|---|

@@ -1,7 +1,7 @@
 # GLASSBOX BLUEPRINT — synthesis of interpretable reduced-round distinguishers, with the test run built in
 
-**Commission:** Darell, 2026-12-04 — build the GLASSBOX blueprint using the Skill Router + MCP Mixer + GitHub resources stack, test run included.
-**Cluster:** Agent X (ingredient research, §4–§5) · Meta-Architect (synthesis, all sections) · Router composition record (§6).
+**Commission:** Darell, 2026-12-04 — build the GLASSBOX blueprint using a skill-routing step + a tool-pairing step + GitHub resources, test run included.
+**Method:** the research agent (ingredient research, §4–§5) · the synthesis agent (synthesis, all sections) · composition record (§6).
 **Status: BLUEPRINT ONLY.** Specification, not a build. No installs, no code executed against third-party systems, nothing published. Every downstream activation is per-item on Darell's word.
 **Candidate state entering this blueprint:** GLASSBOX-revised — Phase II PARTIALLY NOVEL (0.595) → GPT red team (PROCEED WITH NAMED CHANGES) → Cycle 2 re-gate **HELD at 0.614**, novelty 0.55 below the floor, disposition: *run Stage 0/0.5, then re-gate with evidence instead of argument.* This blueprint is the instrument for exactly that.
 
@@ -164,9 +164,9 @@ Method: GitHub API (authenticated, this run, 2026-12-04) — repo record, licenc
 
 ---
 
-## 5. MCP Mixer pairings — proposals, per-item gates, nothing installed
+## 5. MCP tool pairings — proposals, per-item gates, nothing installed
 
-Mixer method (per the MCP-MIXER skill): Phase 1 tool/domain mapping → Phase 2 novelty matrix (synthesis patterns) → Phase 3 chain design. Mixer Rule 2 binds: **compose only connected or scout-vetted servers; the Mixer never installs, connects, or credentials anything; every new server needs Darell's per-server go-ahead.** Server facts below are carried from this run's verified A2 leg (`build/research-mcp.md`, sources checked 2026-12-04) and re-scoped to GLASSBOX's needs — GLASSBOX has **no HDF5 surface** (corpora are locally generated arrays and manifests), which removes SCOREBOARD's hardest pairing gap entirely.
+Pairing method: Phase 1 tool/domain mapping → Phase 2 novelty matrix (synthesis patterns) → Phase 3 chain design. One rule binds throughout: **compose only connected or vetted servers; the pairing step never installs, connects, or credentials anything; every new server needs Darell's per-server go-ahead.** Server facts below are carried from this run's verified A2 leg (`build/research-mcp.md`, sources checked 2026-12-04) and re-scoped to GLASSBOX's needs — GLASSBOX has **no HDF5 surface** (corpora are locally generated arrays and manifests), which removes SCOREBOARD's hardest pairing gap entirely.
 
 ### 5.1 Pairing matrix
 
@@ -181,19 +181,19 @@ Mixer method (per the MCP-MIXER skill): Phase 1 tool/domain mapping → Phase 2 
 
 **Deferred / rejected:** W&B and other cloud experiment trackers (data-egress decision is separate from tool decision; the local registry suffices) · Memory reference server (scratch only at most; the registry is the system of record) · E2B (isolated snippet checks only, maintenance to re-verify; unnecessary at this compute scale) · archived reference Postgres/SQLite servers (unmaintained, known flaws — rejected outright in A2, rejection carried).
 
-### 5.2 Synthesis patterns applied (Mixer Phase 2)
+### 5.2 Synthesis patterns applied (pairing method, Phase 2)
 
 - **Closed Loop Automation** — corpus-generation events (§2.1) trigger synthesis/extraction/evolution runs; Auditor verdicts and certification outcomes persist to the SQLite registry (§2.8), and the registry state gates the next loop round (e.g., a fired AT test closes the AES increments without human re-litigation). *Servers: Jupyter (execution) → Filesystem (artefacts) → SQLite Toolbox (state).*
 - **Structural Translation** — neural-oracle internals (Fourier coefficients, DDT-approximation structure) are translated into *statistic artifacts* in the Auditor's catalogue format, so extraction outputs and synthesis outputs become directly comparable objects in the same registry schema. *Servers: Jupyter (extraction) → SQLite Toolbox (comparable records).*
 - **Domain Inversion (watch loop)** — the arXiv/Fetch literature stream controls the build's risk state: a new collision-class paper landing in the watch flips the affected claim's label in the registry and flags the increment it touches. *Servers: arXiv + Fetch (source) → registry (state).*
 
-**Mixer operating rules honoured in every proposed chain:** zero-collision (all reads complete before any write in a chain) · explicit schema conversion at every server boundary (no raw payload passing) · graceful degrade (a failed server degrades the chain's output and is reported, never silently routed around) · irreversible actions (none exist in this blueprint's chains — no sends, posts, or purchases are proposed anywhere) · every write reported.
+**Pairing operating rules honoured in every proposed chain:** zero-collision (all reads complete before any write in a chain) · explicit schema conversion at every server boundary (no raw payload passing) · graceful degrade (a failed server degrades the chain's output and is reported, never silently routed around) · irreversible actions (none exist in this blueprint's chains — no sends, posts, or purchases are proposed anywhere) · every write reported.
 
 ---
 
-## 6. Skill Router composition record
+## 6. Skill-routing composition record
 
-Router process followed (local-skill-router SKILL.md): registry-first lookup → intent DAG → mode selection → five QC gates → telemetry. **Authority note:** Darell invoked the Router *for this blueprint task*; that invocation activates the **composition** work. It does not activate any downstream explicit-invocation skill — each one below is marked PROPOSED and still needs its own word at build time.
+Routing process followed: registry-first lookup → intent DAG → mode selection → five QC gates → telemetry. **Authority note:** Darell commissioned the routing step *for this blueprint task*; that commission activates the **composition** work. It does not activate any downstream explicit-invocation procedure — each one below is marked PROPOSED and still needs its own word at build time.
 
 ### 6.1 Intent DAG (triage)
 1. **Verify ingredients** (GitHub, at the source) → artifact: §4 table.
@@ -203,22 +203,22 @@ Router process followed (local-skill-router SKILL.md): registry-first lookup →
 
 ### 6.2 Composition
 
-- **Mode A — Horizontal Mix (pairing-design step):** `local-skill-router` × `local-mcp-mixer` core rules fused for §5 (both invoked by Darell for this task; combined core text under the 4,000-token ceiling — worked examples and run logs stripped). Output: the pairing matrix with Mixer synthesis patterns stated.
-- **Mode B — Vertical Chain (the run itself):** `local-research-innovation-engine` (governs the run; JEV framing and the five-class taxonomy) → `local-mcp-scout` **[PROPOSED — explicit-invocation; the vetting seat for any *new* MCP server before adoption; not activated by this composition]** → `local-mcp-mixer` (active, §5) → `local-recursive-bounce-search` **[PROPOSED and FENCED — see Gate 1]** → `local-audit-agent` (propose-only, read-only; the Gate-5 critic seat for later increments — proposed, runs only on Darell's word). Schema handoffs: each step's artifact is a named section of this blueprint; a failed validation holds the chain at that step.
-- **Mode C — Recursive Nesting:** the GitHub-verification leg (§4) ran as one isolated research step returning distilled results only (this session's Agent X leg) — logical depth 1, no skill repeated in the stack.
+- **Mode A — Horizontal Mix (pairing-design step):** the skill-routing and tool-pairing core rules fused for §5 (both commissioned by Darell for this task; combined core text under the 4,000-token ceiling — worked examples and run logs stripped). Output: the pairing matrix with the pairing synthesis patterns stated.
+- **Mode B — Vertical Chain (the run itself):** the research-governance procedure (governs the run; the scoring gate's framing and the five-class taxonomy) → a capability-vetting procedure **[PROPOSED — explicit-invocation; the vetting seat for any *new* MCP server before adoption; not activated by this composition]** → the tool-pairing procedure (active, §5) → a doc-vs-code gap-check procedure **[PROPOSED and FENCED — see Gate 1]** → an independent audit procedure (propose-only, read-only; the Gate-5 critic seat for later increments — proposed, runs only on Darell's word). Schema handoffs: each step's artifact is a named section of this blueprint; a failed validation holds the chain at that step.
+- **Mode C — Recursive Nesting:** the GitHub-verification leg (§4) ran as one isolated research step returning distilled results only (this session's research-agent leg) — logical depth 1, no procedure repeated in the stack.
 
 ### 6.3 Gate results
 
 | Gate | Result |
 |---|---|
-| **1 — Static scan / currency** | Registry hashes checked this run for all nine routed/proposed skills: **8 OK**. **`local-recursive-bounce-search` — HASH DRIFTED** since indexing (risk tier: elevated). Per Router rules it is **not routed** until re-scanned; in this composition it appears only as a fenced proposal (doc-vs-code gap checks on ingredient repos at build time), and the drift is recorded here and in telemetry. No external (skillsmp) ingredient was ingested in this run — deliberate: the composition is entirely local-tier. |
-| **2 — Conflict matrix** | `local-audit-agent` carries `posture:propose-only` + `env:read-only`; it is confined to the chain's critic seat and never mixed with an executor. `local-cyber-research` (collection-engine posture) was considered for the prior-art watch and **not** fused into the Mode A mix (polarity mismatch with the Router's propose-only posture); the watch is instead specified as a Mixer chain (§5.2, Domain Inversion) using arXiv/Fetch servers. No declared `conflicts_with` exists among the composed skills. |
-| **3 — Depth & cycles** | Stack: [research-innovation-engine → mcp-mixer] active depth 2 ≤ 3; nested verification leg depth 1; no skill ID repeats in any stack. Pass. |
+| **1 — Static scan / currency** | Registry hashes checked this run for all nine routed/proposed procedures: **8 OK**. **The doc-vs-code gap-check procedure — HASH DRIFTED** since indexing (risk tier: elevated). Per the routing rules it is **not routed** until re-scanned; in this composition it appears only as a fenced proposal (doc-vs-code gap checks on ingredient repos at build time), and the drift is recorded here and in telemetry. No external (skillsmp) ingredient was ingested in this run — deliberate: the composition is entirely local-tier. |
+| **2 — Conflict matrix** | The independent audit procedure carries `posture:propose-only` + `env:read-only`; it is confined to the chain's critic seat and never mixed with an executor. A cyber-research collection procedure (collection-engine posture) was considered for the prior-art watch and **not** fused into the Mode A mix (polarity mismatch with the routing step's propose-only posture); the watch is instead specified as a pairing chain (§5.2, Domain Inversion) using arXiv/Fetch servers. No declared `conflicts_with` exists among the composed procedures. |
+| **3 — Depth & cycles** | Stack: [research-governance procedure → tool-pairing procedure] active depth 2 ≤ 3; nested verification leg depth 1; no procedure repeats in any stack. Pass. |
 | **4 — Sandboxing** | No bundled scripts were executed in this run. GitHub access was read-only API reads via the existing connector. The one fallback that must stay visible: at build time, Jupyter-pairing code execution is proposed **only** inside a container (§5.1 #3) — if that condition is ever waived, the pairing becomes host execution and needs a fresh, explicit approval naming that fact. |
-| **5 — Output critic** | This blueprint was checked against its sources before filing: every §4 row traces to an API record or a fenced NOT FOUND; every claim in §7 carries a five-class label; K1–K7 in §8 are verbatim in substance from GLASSBOX-REPORT §6 (no relaxation, no renumbering); the test run's acceptance tests trace to K1/K3/K4 + GPT items 1/2/7. **Caveat recorded:** the critic pass is the composing cluster's own; the independent `local-audit-agent` pass is proposed, not run. |
+| **5 — Output critic** | This blueprint was checked against its sources before filing: every §4 row traces to an API record or a fenced NOT FOUND; every claim in §7 carries a five-class label; K1–K7 in §8 are verbatim in substance from GLASSBOX-REPORT §6 (no relaxation, no renumbering); the test run's acceptance tests trace to K1/K3/K4 + GPT items 1/2/7. **Caveat recorded:** the critic pass is the composing team's own; the independent audit pass is proposed, not run. |
 
 ### 6.4 Telemetry
-One `joint_run` line appended to `registry/telemetry.jsonl` for this composition (task gist, modes + skill IDs, gate results incl. the bounce-search drift fence, output path). Down-ranking note: none — no pairing failed; the drift fence is a Gate-1 currency event, not a pairing failure.
+One telemetry line appended for this composition (task gist, modes + procedure IDs, gate results incl. the gap-check drift fence, output path). Down-ranking note: none — no pairing failed; the drift fence is a Gate-1 currency event, not a pairing failure.
 
 ---
 
@@ -256,6 +256,6 @@ Any one of K1–K4, if met, demonstrates repackaging or failure; K5–K7 kill sp
 
 ## 9. Authority limits & next step
 
-Blueprint only, under Darell's 2026-12-04 commission. **Nothing has been installed, connected, executed, or published.** The Router composition (§6) is an inspectable plan: `local-mcp-scout` and `local-audit-agent` remain un-activated proposals; `local-recursive-bounce-search` is fenced pending a Gate-1 re-scan of its drifted hash; every MCP pairing in §5 is a per-item approval. Next steps in order: (1) this blueprint to Darell; (2) GPT red team on the blueprint before any build decision (standing loop discipline, as with the SCOREBOARD spec); (3) the build — starting at Increment 0 — only on Darell's word.
+Blueprint only, under Darell's 2026-12-04 commission. **Nothing has been installed, connected, executed, or published.** The composition (§6) is an inspectable plan: the capability-vetting and independent audit procedures remain un-activated proposals; the doc-vs-code gap-check procedure is fenced pending a Gate-1 re-scan of its drifted hash; every MCP pairing in §5 is a per-item approval. Next steps in order: (1) this blueprint to Darell; (2) GPT red team on the blueprint before any build decision (standing loop discipline, as with the SCOREBOARD spec); (3) the build — starting at Increment 0 — only on Darell's word.
 
-*Meta-Architect synthesis complete. Cross-checks: §4 zero phantom ingredients (2 fenced NOT FOUND/NOT VERIFIED rows with paper-based fallbacks) · §1.4 acceptance tests trace to K1/K3/K4 + AT-0.5 (GPT item 2) + AT-0.6/0.7 (K6/K7) · §7 five-class labels on every capability claim · §8 kill conditions unchanged · §0 reduced-round scope, no full-AES claim anywhere.*
+*Synthesis complete. Cross-checks: §4 zero phantom ingredients (2 fenced NOT FOUND/NOT VERIFIED rows with paper-based fallbacks) · §1.4 acceptance tests trace to K1/K3/K4 + AT-0.5 (GPT item 2) + AT-0.6/0.7 (K6/K7) · §7 five-class labels on every capability claim · §8 kill conditions unchanged · §0 reduced-round scope, no full-AES claim anywhere.*
