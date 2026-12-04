@@ -107,6 +107,10 @@ A build blueprint for the comparative synthesis-methods programme: enumerative s
 
 *What GLASSBOX is designed to do — design-stage abilities, none yet demonstrated*
 
+![GLASSBOX terminal concept animation](assets/glassbox-terminal.gif)
+
+*Concept animation — GLASSBOX is a design-stage programme; nothing has run yet.*
+
 The blueprint went through the loop three times in one day:
 
 - **v1 → GPT: PILOT WITHHELD** — ten named changes (R1–R10): the test run could pass without proving the synthesis claim; reproduction and comparison were conflated; the certification set and the search objective contradicted each other.
