@@ -4,6 +4,8 @@
 
 > **Disclaimer — defensive research only.** This repository is published for defensive security research purposes: understanding how AI systems interact with encryption is how defenders measure, test, and strengthen the cryptography everyone depends on. It documents a design-stage research programme. There is no operational tooling here, nothing in it attacks any system, and the methods described concern reduced-round research ciphers and authorised laboratory settings only.
 
+> **What this is:** GLASSBOX is a modular de-encryption research system. A neural oracle learns to read the statistical traces encryption leaves behind; GLASSBOX extracts what it knows into small, human-readable programs — so weaknesses in a cipher can be found, named, and independently checked. It is built from plug-in modules — trace sources, extraction baselines, program synthesis, audit, sealed certification — each swappable and extensible. **Status: design stage. This is a research programme, not a finished tool — nothing is built yet, and no capability is demonstrated.**
+
 > **STATUS: PROOF OF CONCEPT — DESIGN-STAGE RECORD.**
 > **Nothing in this repository has been built.** No code, no experiments run, no results measured.
 > **Demonstrated performance: NONE** — for every candidate and artifact named below.
