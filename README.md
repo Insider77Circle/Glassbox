@@ -2,6 +2,8 @@
 
 ![The run at a glance](assets/hero-diagram.webp)
 
+> **Disclaimer — defensive research only.** This repository is published for defensive security research purposes: understanding how AI systems interact with encryption is how defenders measure, test, and strengthen the cryptography everyone depends on. It documents a design-stage research programme. There is no operational tooling here, nothing in it attacks any system, and the methods described concern reduced-round research ciphers and authorised laboratory settings only.
+
 > **STATUS: PROOF OF CONCEPT — DESIGN-STAGE RECORD.**
 > **Nothing in this repository has been built.** No code, no experiments run, no results measured.
 > **Demonstrated performance: NONE** — for every candidate and artifact named below.
@@ -96,6 +98,14 @@ The buildable artifact the programme converged on: an application that runs the 
 ### GLASSBOX — the synthesis blueprint · [`glassbox/`](glassbox/)
 
 A build blueprint for the comparative synthesis-methods programme: enumerative synthesis over a DSL of named cryptanalytic statistics vs. Yuan-style extraction vs. EACirc-style evolution, on reduced-round targets, test-run first — Stage 0 replicates the published Speck32/64 results, Stage 0.5 runs a planted-target sealed benchmark, and the kill conditions K1–K7 are wired to fire at Speck scale before AES is touched.
+
+![How GLASSBOX works](assets/glassbox-how-it-works.webp)
+
+*How GLASSBOX works*
+
+![What GLASSBOX is designed to do](assets/glassbox-ability.webp)
+
+*What GLASSBOX is designed to do — design-stage abilities, none yet demonstrated*
 
 The blueprint went through the loop three times in one day:
 
