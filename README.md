@@ -17,6 +17,12 @@ Either outcome is a result worth having. If synthesis survives the Auditor and c
 
 That is the bet. Everything below is the governed research run that produced this design — and the design itself.
 
+## Where this leads — the application
+
+The destination named by the commission behind this work is an open-source application that attempts decryption — in the only forms the evidence supports: **side-channel key recovery** against physical implementations (the power and electromagnetic traces a device leaks while it encrypts) and **reduced-round cryptanalysis** in the laboratory. Not ciphertext-only attacks on full AES: this run tested that premise and falsified it on the record (PF-1, below).
+
+GLASSBOX is that application's core — the part that decides whether an attempt produced knowledge or noise. The application supplies the traces and runs the attempts; GLASSBOX turns a neural network's success into a small, readable program, audited against the known statistics and certified on sealed data. An application without that core is a claim machine — it announces weaknesses nobody can check. With it, every successful attempt becomes a named, reproducible recipe that any other researcher can run, verify, or refute. That is what makes the application worth building in the open: not that it attempts decryption, but that its results arrive with receipts.
+
 > **Disclaimer — defensive research only.** This repository is published for defensive security research purposes: understanding how AI systems interact with encryption is how defenders measure, test, and strengthen the cryptography everyone depends on. It documents a design-stage research programme. There is no operational tooling here, nothing in it attacks any system, and the methods described concern reduced-round research ciphers and authorised laboratory settings only.
 
 > **What this is:** GLASSBOX is a modular de-encryption research system. A neural oracle learns to read the statistical traces encryption leaves behind; GLASSBOX extracts what it knows into small, human-readable programs — so weaknesses in a cipher can be found, named, and independently checked. It is built from plug-in modules — trace sources, extraction baselines, program synthesis, audit, sealed certification — each swappable and extensible. **Status: design stage. This is a research programme, not a finished tool — nothing is built yet, and no capability is demonstrated.**
