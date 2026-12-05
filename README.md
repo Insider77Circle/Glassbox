@@ -1,6 +1,21 @@
-# AES Cryptanalysis Run — a governed AI research run
+# GLASSBOX — the interpretable distinguisher engine
 
-![The run at a glance](assets/hero-diagram.webp)
+![What GLASSBOX does](assets/glassbox-explained.webp)
+
+## Why this exists — the "so what"
+
+Neural networks are the most interesting development in cryptanalysis in a decade — and every one of them is a black box. When a neural distinguisher beats classical statistics on a reduced-round cipher, it is claiming to have found a statistical weakness in the cipher. But the claim lives inside millions of weights. Nobody can read it, name it, or check it — and nobody can tell apart the two possibilities that matter:
+
+- the network discovered a **genuinely new weakness** in the cipher — a result the whole field would build on, or
+- it **re-learned a known statistic** in an unreadable form — and the "advance" is an illusion.
+
+Right now, the field cannot tell these apart. It takes the black box on faith.
+
+**GLASSBOX is the machine built to settle that question.** It trains a neural distinguisher, then forces what the network knows into small, human-readable programs — under a protocol designed to survive hostile review: published baselines the synthesis has to beat (extraction and evolution), an Auditor whose entire job is to prove the "new" statistic is really an old one in disguise, certification data sealed away from the search process, statistics frozen before any run, and kill conditions registered in advance that can end the programme on the record.
+
+Either outcome is a result worth having. If synthesis survives the Auditor and certification, the field gets the first neural distinguisher it can actually **read, name, and build on**. If it doesn't, the record shows — with receipts — that there was nothing new in the box. Both are answers. What GLASSBOX refuses to produce is a third thing: another claim nobody can check.
+
+That is the bet. Everything below is the governed research run that produced this design — and the design itself.
 
 > **Disclaimer — defensive research only.** This repository is published for defensive security research purposes: understanding how AI systems interact with encryption is how defenders measure, test, and strengthen the cryptography everyone depends on. It documents a design-stage research programme. There is no operational tooling here, nothing in it attacks any system, and the methods described concern reduced-round research ciphers and authorised laboratory settings only.
 
@@ -10,6 +25,10 @@
 > **Nothing in this repository has been built.** No code, no experiments run, no results measured.
 > **Demonstrated performance: NONE** — for every candidate and artifact named below.
 > GLASSBOX is **reduced-round research cryptanalysis only**. **No claim about full-round AES appears anywhere in this repository**, and none should be read into it.
+
+## The run that produced it
+
+![The run at a glance](assets/hero-diagram.webp)
 
 On 2026-12-04, an autonomous research agent — working a governed loop of exploration, synthesis, and scoring against a fixed gate, with **ChatGPT seated as an external adversarial red team** — ran a one-day investigation into a single question:
 
