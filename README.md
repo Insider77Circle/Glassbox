@@ -157,6 +157,10 @@ GLASSBOX blueprint v1 declared the Yuan et al. extraction code **"NOT FOUND"** a
 
 ---
 
+## Modules
+
+**WEAKFIELD** — [`weakfield/`](weakfield/) — a module that transplants GLASSBOX's nominator machinery and certified-recipe measurement spine into a different problem: a standing observatory that screens public RSA key corpora and factors only the keys produced by flawed generators (its scope is stated in full on its own page; no claim is made on properly generated keys). The AES distinguisher engine does not transfer — RSA has no rounds to read — and is not used. Gate record: v1 HELD (0.704, the learned screen sat in the judge's seat — PF-2's pattern), v2 **PASS (0.734)** after a role adjustment demoted it to nominator and certifier. Design only — nothing built, nothing executed against any key.
+
 ## Repository inventory
 
 | Path | Contents |
@@ -165,6 +169,7 @@ GLASSBOX blueprint v1 declared the Yuan et al. extraction code **"NOT FOUND"** a
 | `assets/` | The run's own generated artwork (hero diagram, launch poster) |
 | `glassbox/` | Blueprint v1, v2, v3 · both GPT dispositions · Phase II GLASSBOX report |
 | `scoreboard/` | BUILD-SPEC v1 · GPT spec disposition *(v2 in flight at publication)* |
+| `weakfield/` | WEAKFIELD module — weak-key observatory design: module README · architecture diagram (design only) |
 | `record/` | RUN-REPORT · CANDIDATES · KEYSMITH-REPORT · CROSS-CANDIDATE-ASSESSMENT · DISPOSITION-GPT-REDTEAM · VERIFY-GPT-LEADS · both domain sweeps · REGATE · FINAL-OUTPUT · BUILD-ORDER-BO-2026-12-04-AES · BUILD-RESEARCH |
 
 **Documents only.** Every file here is text authored by this run. There is no third-party code, data, or model weight in this repository — the provenance fencing specified in the blueprints applies to this repo too. No licence file is included; default copyright applies.

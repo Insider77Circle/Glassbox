@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700" font-family="monospace">
+<rect width="1180" height="700" fill="#07090f"/>
+<text x="590" y="36" fill="#e8f6ff" font-size="21" text-anchor="middle">WEAKFIELD v2 — THE WEAK-KEY OBSERVATORY</text>
+<text x="590" y="58" fill="#5f7a8c" font-size="12" text-anchor="middle">scope, never abbreviated: RSA keys produced by flawed generators only · no claim on properly generated keys</text>
+
+<!-- CORPORA -->
+<rect x="30" y="90" width="250" height="120" rx="10" fill="#0a1216" stroke="#21e6c1" stroke-width="2"/>
+<text x="155" y="120" fill="#21e6c1" font-size="15" text-anchor="middle">PUBLIC KEY CORPORA</text>
+<text x="155" y="144" fill="#c2ded7" font-size="11.5" text-anchor="middle">Certificate Transparency logs</text>
+<text x="155" y="162" fill="#c2ded7" font-size="11.5" text-anchor="middle">SSH scan data · public key dumps</text>
+<text x="155" y="180" fill="#c2ded7" font-size="11.5" text-anchor="middle">millions of keys, refreshing daily</text>
+<text x="155" y="198" fill="#5f8c81" font-size="11" text-anchor="middle">keys are public by design — collection is legal</text>
+
+<!-- SCREENING CASCADE -->
+<rect x="340" y="90" width="280" height="120" rx="10" fill="#0d0d16" stroke="#b26bff" stroke-width="2"/>
+<text x="480" y="120" fill="#b26bff" font-size="15" text-anchor="middle">SCREENING CASCADE</text>
+<text x="480" y="144" fill="#cfc4dd" font-size="11.5" text-anchor="middle">cheap many-target tests first</text>
+<text x="480" y="162" fill="#cfc4dd" font-size="11.5" text-anchor="middle">(immune cross-reactivity: one test,</text>
+<text x="480" y="180" fill="#cfc4dd" font-size="11.5" text-anchor="middle">millions of keys per pass)</text>
+<text x="480" y="198" fill="#7a6a8c" font-size="11" text-anchor="middle">prefix-bucketed neighbour tests (GIS trick)</text>
+
+<!-- DETERMINISTIC JUDGE -->
+<rect x="680" y="90" width="290" height="120" rx="10" fill="#160a10" stroke="#ff2e63" stroke-width="2.5"/>
+<text x="825" y="120" fill="#ff2e63" font-size="15" text-anchor="middle">THE JUDGE — DETERMINISTIC ONLY</text>
+<text x="825" y="144" fill="#e8ccd4" font-size="11.5" text-anchor="middle">batch GCD · shared primes</text>
+<text x="825" y="162" fill="#e8ccd4" font-size="11.5" text-anchor="middle">ROCA fingerprint · Fermat close primes</text>
+<text x="825" y="180" fill="#e8ccd4" font-size="11.5" text-anchor="middle">small factors / ECM · badkeys battery · blocklists</text>
+<text x="825" y="198" fill="#8c5f6e" font-size="11" text-anchor="middle">no key is weak until arithmetic says so</text>
+
+<text x="310" y="155" fill="#21e6c1" font-size="18" text-anchor="middle">→</text>
+<text x="650" y="155" fill="#b26bff" font-size="18" text-anchor="middle">→</text>
+
+<!-- FACTORED -->
+<rect x="1000" y="90" width="150" height="120" rx="10" fill="#0a140d" stroke="#39ff6a" stroke-width="2"/>
+<text x="1075" y="126" fill="#39ff6a" font-size="14" text-anchor="middle">FACTORED</text>
+<text x="1075" y="150" fill="#c2e8cc" font-size="11" text-anchor="middle">keys that fall</text>
+<text x="1075" y="168" fill="#c2e8cc" font-size="11" text-anchor="middle">clustered by</text>
+<text x="1075" y="186" fill="#c2e8cc" font-size="11" text-anchor="middle">vendor family</text>
+<text x="985" y="155" fill="#39ff6a" font-size="18" text-anchor="middle">→</text>
+
+<!-- GLASSBOX NOMINATOR -->
+<rect x="340" y="280" width="630" height="130" rx="10" fill="#161003" stroke="#ffc400" stroke-width="2.5"/>
+<text x="655" y="312" fill="#ffc400" font-size="16" text-anchor="middle">GLASSBOX — NOMINATOR &amp; CERTIFIER (never judge)</text>
+<text x="655" y="336" fill="#e8dcbb" font-size="11.5" text-anchor="middle">NOMINATES: clusters unexplained corpus anomalies by generator "accent" (stylometry)</text>
+<text x="655" y="354" fill="#e8dcbb" font-size="11.5" text-anchor="middle">→ proposes a candidate NEW flaw-family fingerprint → deterministic tests confirm or kill it</text>
+<text x="655" y="372" fill="#e8dcbb" font-size="11.5" text-anchor="middle">CERTIFIES: every run publishes its recipe — battery version, corpus hash, hit-rates</text>
+<text x="655" y="390" fill="#8c7c4f" font-size="11" text-anchor="middle">confirmed families permanently join the battery · the AI points, arithmetic decides</text>
+
+<path d="M655 280 L655 218" stroke="#ffc400" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="665" y="248" fill="#ffc400" font-size="11">nominations enter the battery only after confirmation</text>
+<path d="M480 410 L480 470" stroke="#ffc400" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+<!-- CERTIFICATION SPINE -->
+<rect x="30" y="470" width="700" height="110" rx="10" fill="#081018" stroke="#2e9bff" stroke-width="2"/>
+<text x="380" y="500" fill="#2e9bff" font-size="15" text-anchor="middle">MEASUREMENT SPINE — the observatory's real product</text>
+<text x="380" y="524" fill="#c2d4e8" font-size="11.5" text-anchor="middle">hit-rate time series per flaw class, run over run, replayable by any third party</text>
+<text x="380" y="542" fill="#c2d4e8" font-size="11.5" text-anchor="middle">the weak-key population, measured as it declines (ecology: the harvested population learns)</text>
+<text x="380" y="560" fill="#5f7a8c" font-size="11" text-anchor="middle">2012: 0.50% of TLS hosts · 2025: hundreds in 31.6M SSH keys · the curve is the science</text>
+
+<!-- DISCLOSURE -->
+<rect x="790" y="470" width="360" height="110" rx="10" fill="#08131a" stroke="#2ee6ff" stroke-width="2"/>
+<text x="970" y="500" fill="#2ee6ff" font-size="15" text-anchor="middle">DISCLOSURE QUEUE</text>
+<text x="970" y="524" fill="#c2dde8" font-size="11.5" text-anchor="middle">shared exposure = outbreak: cluster by source</text>
+<text x="970" y="542" fill="#c2dde8" font-size="11.5" text-anchor="middle">coordinated vendor notification (2012 protocol)</text>
+<text x="970" y="560" fill="#5f7f8c" font-size="11" text-anchor="middle">attention is the scarce resource (SETI@home's lesson)</text>
+<path d="M1075 210 L1075 300 L975 300" stroke="#39ff6a" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M970 470 L970 420" stroke="#2ee6ff" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+<!-- FALSIFIER -->
+<rect x="30" y="610" width="1120" height="60" rx="10" fill="#12060a" stroke="#ff5577" stroke-width="1.5"/>
+<text x="590" y="636" fill="#ff8899" font-size="12.5" text-anchor="middle">PRE-REGISTERED FALSIFIERS — two consecutive quarterly runs with factorable fraction &lt; 10⁻⁵ kill the harvest premise ·</text>
+<text x="590" y="656" fill="#ff8899" font-size="12.5" text-anchor="middle">if the nominator shows no lift over random cluster ordering, the Glassbox layer is removed as decoration — the observatory survives it</text>
+</svg>
