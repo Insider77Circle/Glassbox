@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720" font-family="monospace">
+<rect width="1180" height="720" fill="#07090f"/>
+<text x="590" y="36" fill="#e8f6ff" font-size="21" text-anchor="middle">GLASSBOX BLUEPRINT v3 — THE PIPELINE</text>
+<text x="590" y="58" fill="#5f7a8c" font-size="12" text-anchor="middle">the review loop on top · the build increments below · no increment is authorised by any version of the blueprint</text>
+
+<!-- V1 -->
+<rect x="30" y="90" width="200" height="120" rx="10" fill="#0d0d16" stroke="#b26bff" stroke-width="2"/>
+<text x="130" y="120" fill="#b26bff" font-size="15" text-anchor="middle">BLUEPRINT v1</text>
+<text x="130" y="144" fill="#cfc4dd" font-size="11.5" text-anchor="middle">eight-component</text>
+<text x="130" y="162" fill="#cfc4dd" font-size="11.5" text-anchor="middle">architecture</text>
+<text x="130" y="180" fill="#cfc4dd" font-size="11.5" text-anchor="middle">test-run-first design</text>
+<text x="130" y="198" fill="#7a6a8c" font-size="11" text-anchor="middle">2026-12-04</text>
+
+<!-- GPT 1 -->
+<rect x="260" y="90" width="210" height="120" rx="10" fill="#160a10" stroke="#ff2e63" stroke-width="2"/>
+<text x="365" y="120" fill="#ff2e63" font-size="15" text-anchor="middle">GPT RED TEAM #1</text>
+<text x="365" y="144" fill="#e8ccd4" font-size="11.5" text-anchor="middle">PILOT WITHHELD</text>
+<text x="365" y="162" fill="#e8ccd4" font-size="11.5" text-anchor="middle">ten named changes:</text>
+<text x="365" y="180" fill="#e8ccd4" font-size="11.5" text-anchor="middle">R1–R10</text>
+<text x="365" y="198" fill="#8c5f6e" font-size="11" text-anchor="middle">reproduction ≠ comparison</text>
+
+<!-- V2 -->
+<rect x="500" y="90" width="200" height="120" rx="10" fill="#0d0d16" stroke="#b26bff" stroke-width="2"/>
+<text x="600" y="120" fill="#b26bff" font-size="15" text-anchor="middle">BLUEPRINT v2</text>
+<text x="600" y="144" fill="#cfc4dd" font-size="11.5" text-anchor="middle">protocol revision</text>
+<text x="600" y="162" fill="#cfc4dd" font-size="11.5" text-anchor="middle">R1–R10 as operative</text>
+<text x="600" y="180" fill="#cfc4dd" font-size="11.5" text-anchor="middle">protocol</text>
+<text x="600" y="198" fill="#7a6a8c" font-size="11" text-anchor="middle">architecture unchanged</text>
+
+<!-- GPT 2 -->
+<rect x="730" y="90" width="210" height="120" rx="10" fill="#160a10" stroke="#ff2e63" stroke-width="2"/>
+<text x="835" y="120" fill="#ff2e63" font-size="15" text-anchor="middle">GPT RE-REVIEW</text>
+<text x="835" y="144" fill="#e8ccd4" font-size="11.5" text-anchor="middle">PILOT STILL WITHHELD</text>
+<text x="835" y="162" fill="#e8ccd4" font-size="11.5" text-anchor="middle">R2 · R4 · R6 · R9 CLOSED</text>
+<text x="835" y="180" fill="#e8ccd4" font-size="11.5" text-anchor="middle">two-track design accepted</text>
+<text x="835" y="198" fill="#8c5f6e" font-size="11" text-anchor="middle">"correct the protocol,</text>
+
+<!-- V3 -->
+<rect x="970" y="90" width="180" height="120" rx="10" fill="#161003" stroke="#ffc400" stroke-width="2.5"/>
+<text x="1060" y="120" fill="#ffc400" font-size="15" text-anchor="middle">BLUEPRINT v3</text>
+<text x="1060" y="144" fill="#e8dcbb" font-size="11.5" text-anchor="middle">protocol patch</text>
+<text x="1060" y="162" fill="#e8dcbb" font-size="11.5" text-anchor="middle">exactly five</text>
+<text x="1060" y="180" fill="#e8dcbb" font-size="11.5" text-anchor="middle">corrections</text>
+<text x="1060" y="198" fill="#8c7c4f" font-size="11" text-anchor="middle">current document</text>
+
+<text x="245" y="155" fill="#b26bff" font-size="18" text-anchor="middle">→</text>
+<text x="485" y="155" fill="#ff2e63" font-size="18" text-anchor="middle">→</text>
+<text x="715" y="155" fill="#b26bff" font-size="18" text-anchor="middle">→</text>
+<text x="955" y="155" fill="#ff2e63" font-size="18" text-anchor="middle">→</text>
+
+<text x="590" y="234" fill="#5f7a8c" font-size="11.5" text-anchor="middle">the eight components, unchanged since v1: corpus generator · neural oracle · extraction baseline · evolution baseline · synthesiser · auditor · certification harness · run registry</text>
+
+<!-- NEXT -->
+<rect x="30" y="256" width="540" height="100" rx="10" fill="#081018" stroke="#2e9bff" stroke-width="2"/>
+<text x="300" y="286" fill="#2e9bff" font-size="15" text-anchor="middle">NEXT — FOCUSED GPT RE-REVIEW OF v3</text>
+<text x="300" y="310" fill="#c2d4e8" font-size="11.5" text-anchor="middle">the five corrections checked against the v2 defect list</text>
+<text x="300" y="328" fill="#c2d4e8" font-size="11.5" text-anchor="middle">GPT is advisory only — its claims are leads to verify, never findings</text>
+<text x="300" y="346" fill="#5f7a8c" font-size="11" text-anchor="middle">the disposition's stated loop, before any build decision</text>
+
+<!-- DECISION -->
+<rect x="610" y="256" width="540" height="100" rx="10" fill="#161003" stroke="#ffc400" stroke-width="2.5"/>
+<text x="880" y="286" fill="#ffc400" font-size="15" text-anchor="middle">THE PILOT DECISION — AT DARELL'S DESK</text>
+<text x="880" y="310" fill="#e8dcbb" font-size="11.5" text-anchor="middle">the run registry may block a transition; it can never authorise one</text>
+<text x="880" y="328" fill="#e8dcbb" font-size="11.5" text-anchor="middle">every increment transition requires his explicit recorded approval</text>
+<text x="880" y="346" fill="#8c7c4f" font-size="11" text-anchor="middle">completing an increment never auto-advances the programme</text>
+
+<text x="590" y="312" fill="#2e9bff" font-size="18" text-anchor="middle">→</text>
+
+<text x="590" y="392" fill="#39ff6a" font-size="14" text-anchor="middle">THE PILOT, IF CLEARED — INCREMENTS 0–4 ON SPECK ONLY</text>
+
+<!-- INC 0 -->
+<rect x="30" y="410" width="176" height="130" rx="10" fill="#0a1216" stroke="#21e6c1" stroke-width="2"/>
+<text x="118" y="438" fill="#21e6c1" font-size="13.5" text-anchor="middle">INC 0</text>
+<text x="118" y="462" fill="#c2ded7" font-size="11" text-anchor="middle">FOUNDATIONS</text>
+<text x="118" y="480" fill="#c2ded7" font-size="11" text-anchor="middle">corpus generator</text>
+<text x="118" y="498" fill="#c2ded7" font-size="11" text-anchor="middle">three pools · registry</text>
+<text x="118" y="516" fill="#5f8c81" font-size="10.5" text-anchor="middle">sealed vault · manifests</text>
+
+<!-- INC 1 -->
+<rect x="218" y="410" width="176" height="130" rx="10" fill="#0a1216" stroke="#21e6c1" stroke-width="2"/>
+<text x="306" y="438" fill="#21e6c1" font-size="13.5" text-anchor="middle">INC 1</text>
+<text x="306" y="462" fill="#c2ded7" font-size="11" text-anchor="middle">BASELINES + TRACK A</text>
+<text x="306" y="480" fill="#c2ded7" font-size="11" text-anchor="middle">oracle · Yuan (pinned)</text>
+<text x="306" y="498" fill="#c2ded7" font-size="11" text-anchor="middle">Benamira · EACirc ×2</text>
+<text x="306" y="516" fill="#5f8c81" font-size="10.5" text-anchor="middle">faithful reproductions</text>
+
+<!-- INC 2 -->
+<rect x="406" y="410" width="176" height="130" rx="10" fill="#0a1216" stroke="#21e6c1" stroke-width="2"/>
+<text x="494" y="438" fill="#21e6c1" font-size="13.5" text-anchor="middle">INC 2</text>
+<text x="494" y="462" fill="#c2ded7" font-size="11" text-anchor="middle">SYNTHESISER CORE</text>
+<text x="494" y="480" fill="#c2ded7" font-size="11" text-anchor="middle">DSL v1 spec FROZEN</text>
+<text x="494" y="498" fill="#c2ded7" font-size="11" text-anchor="middle">Pareto search</text>
+<text x="494" y="516" fill="#5f8c81" font-size="10.5" text-anchor="middle">disagreement miner live</text>
+
+<!-- INC 3 -->
+<rect x="594" y="410" width="176" height="130" rx="10" fill="#0a1216" stroke="#21e6c1" stroke-width="2"/>
+<text x="682" y="438" fill="#21e6c1" font-size="13.5" text-anchor="middle">INC 3</text>
+<text x="682" y="462" fill="#c2ded7" font-size="11" text-anchor="middle">AUDITOR</text>
+<text x="682" y="480" fill="#c2ded7" font-size="11" text-anchor="middle">taxonomy v1 · tiers</text>
+<text x="682" y="498" fill="#c2ded7" font-size="11" text-anchor="middle">harness-side mode</text>
+<text x="682" y="516" fill="#5f8c81" font-size="10.5" text-anchor="middle">independent review</text>
+
+<!-- INC 3.5 -->
+<rect x="782" y="410" width="176" height="130" rx="10" fill="#0a1216" stroke="#21e6c1" stroke-width="2"/>
+<text x="870" y="438" fill="#21e6c1" font-size="13.5" text-anchor="middle">INC 3.5</text>
+<text x="870" y="462" fill="#c2ded7" font-size="11" text-anchor="middle">CALIBRATION</text>
+<text x="870" y="480" fill="#c2ded7" font-size="11" text-anchor="middle">IMC mini-study</text>
+<text x="870" y="498" fill="#c2ded7" font-size="11" text-anchor="middle">blinded raters</text>
+<text x="870" y="516" fill="#5f8c81" font-size="10.5" text-anchor="middle">decides K3's interp. leg</text>
+
+<!-- INC 4 -->
+<rect x="970" y="410" width="180" height="130" rx="10" fill="#0a140d" stroke="#39ff6a" stroke-width="2.5"/>
+<text x="1060" y="438" fill="#39ff6a" font-size="13.5" text-anchor="middle">INC 4</text>
+<text x="1060" y="462" fill="#c2e8cc" font-size="11" text-anchor="middle">THE TEST RUN</text>
+<text x="1060" y="480" fill="#c2e8cc" font-size="11" text-anchor="middle">Track B head-to-head</text>
+<text x="1060" y="498" fill="#c2e8cc" font-size="11" text-anchor="middle">Stage 0.5 sealed targets</text>
+<text x="1060" y="516" fill="#5f8c67" font-size="10.5" text-anchor="middle">K1–K7 wired to fire here</text>
+
+<text x="212" y="480" fill="#21e6c1" font-size="15" text-anchor="middle">→</text>
+<text x="400" y="480" fill="#21e6c1" font-size="15" text-anchor="middle">→</text>
+<text x="588" y="480" fill="#21e6c1" font-size="15" text-anchor="middle">→</text>
+<text x="776" y="480" fill="#21e6c1" font-size="15" text-anchor="middle">→</text>
+<text x="964" y="480" fill="#21e6c1" font-size="15" text-anchor="middle">→</text>
+
+<!-- LOCKED -->
+<rect x="30" y="580" width="1120" height="110" rx="10" fill="#12060a" stroke="#ff5577" stroke-width="1.5"/>
+<text x="590" y="610" fill="#ff8899" font-size="14" text-anchor="middle">LOCKED — INCREMENTS 5–6 (AES) DO NOT START</text>
+<text x="590" y="634" fill="#e8ccd4" font-size="11.5" text-anchor="middle">Inc 5: AES-128 at 4 rounds (coverage comparisons — K5's home ground) · Inc 6: AES-128 at 5 rounds + generalisation battery</text>
+<text x="590" y="652" fill="#e8ccd4" font-size="11.5" text-anchor="middle">both unlock only if the test run passes AND Darell authorises them</text>
+<text x="590" y="670" fill="#8c5f6e" font-size="11" text-anchor="middle">standing descope rule: if budget halves, Increments 5–6 go first — the test run is the last thing cut</text>
+</svg>

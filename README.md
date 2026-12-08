@@ -131,6 +131,10 @@ The buildable artifact the programme converged on: an application that runs the 
 
 A build blueprint for the comparative synthesis-methods programme: enumerative synthesis over a DSL of named cryptanalytic statistics vs. Yuan-style extraction vs. EACirc-style evolution, on reduced-round targets, test-run first — Stage 0 replicates the published Speck32/64 results, Stage 0.5 runs a planted-target sealed benchmark, and the kill conditions K1–K7 are wired to fire at Speck scale before AES is touched.
 
+![GLASSBOX architecture — the interpretable distinguisher engine](diagrams/glassbox-architecture.svg)
+
+*The engine: reduced-round ciphertext in, a readable program out, a certified recipe as the receipt — with the PF-1 boundary drawn on the diagram, where it belongs.*
+
 ![How GLASSBOX works](assets/glassbox-how-it-works.webp)
 
 *How GLASSBOX works*
@@ -149,6 +153,10 @@ The blueprint went through the loop three times in one day:
 - **v2 → GPT focused re-review: PILOT STILL WITHHELD** — R2, R4, R6, R9 **CLOSED**; the two-track architecture explicitly accepted; final position: *"correct the protocol, not the architecture — preserve GLASSBOX, do not kill it."*
 - **v3 (included here)** implements exactly the five remaining corrections: K4 repaired so comparisons never cross tracks, the statistical inference procedures completed, the Auditor/harness interface defined, K3/K5/K6 made fully executable, and the provenance record completed. A focused GPT re-review of v3 is the next step; the pilot decision sits at the commissioner's desk. **No increment is authorised by any version of this document.**
 
+![GLASSBOX blueprint v3 — the pipeline](diagrams/pipeline.svg)
+
+*The pipeline: three blueprint versions, two GPT withholdings, one decision seat — and the pilot, if it is ever cleared, is Increments 0–4 on Speck only.*
+
 Full record: [`glassbox/GLASSBOX-BLUEPRINT.md`](glassbox/GLASSBOX-BLUEPRINT.md) · [`glassbox/GLASSBOX-BLUEPRINT-V2.md`](glassbox/GLASSBOX-BLUEPRINT-V2.md) · [`glassbox/GLASSBOX-BLUEPRINT-V3.md`](glassbox/GLASSBOX-BLUEPRINT-V3.md) · [`glassbox/DISPOSITION-GPT-GLASSBOX.md`](glassbox/DISPOSITION-GPT-GLASSBOX.md) · [`glassbox/DISPOSITION-GPT-GLASSBOX-V2.md`](glassbox/DISPOSITION-GPT-GLASSBOX-V2.md)
 
 ## The house error, owned in the open
@@ -161,12 +169,17 @@ GLASSBOX blueprint v1 declared the Yuan et al. extraction code **"NOT FOUND"** a
 
 **WEAKFIELD** — [`weakfield/`](weakfield/) — a module that transplants GLASSBOX's nominator machinery and certified-recipe measurement spine into a different problem: a standing observatory that screens public RSA key corpora and factors only the keys produced by flawed generators (its scope is stated in full on its own page; no claim is made on properly generated keys). The AES distinguisher engine does not transfer — RSA has no rounds to read — and is not used. Gate record: v1 HELD (0.704, the learned screen sat in the judge's seat — PF-2's pattern), v2 **PASS (0.734)** after a role adjustment demoted it to nominator and certifier. Design only — nothing built, nothing executed against any key.
 
+![The GLASSBOX programme — family map](diagrams/programme-map.svg)
+
+*The family, with its gate record on its face: two premises falsified and banked, two candidates held, one pilot withheld, one module passed — design only.*
+
 ## Repository inventory
 
 | Path | Contents |
 |---|---|
 | `README.md` | This narrative |
 | `assets/` | The run's own generated artwork (hero diagram, launch poster) |
+| `diagrams/` | GLASSBOX architecture · blueprint pipeline · programme map (SVG) |
 | `glassbox/` | Blueprint v1, v2, v3 · both GPT dispositions · Phase II GLASSBOX report |
 | `scoreboard/` | BUILD-SPEC v1 · GPT spec disposition *(v2 in flight at publication)* |
 | `weakfield/` | WEAKFIELD module — weak-key observatory design: module README · architecture diagram (design only) |
